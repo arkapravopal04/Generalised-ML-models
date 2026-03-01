@@ -1,0 +1,27 @@
+this is the info about all the python file in this folder
+proof of thr concept  -
+
+
+make the most generalized models where the user will only have to do the following
+- enter the file path
+- change the target variabe column
+- determine the structure of the model (if required)
+- batch size for mini gradient descent
+- also determine the number of epochs
+-
+
+
+
+these are the models saved so far - 
+-----> general fully connected network
+
+
+
+
+-----> generalized convolution neural network 
+
+
+
+
+
+----->general yolo architecture to draw boundnig boxes for object detection in real time
